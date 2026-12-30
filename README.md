@@ -8,7 +8,7 @@ The driver for an Xbox One pad on the USB socket of the Volvo Sensus head unit (
 > **It can make the whole head unit restart.** The driver, `gamepad.dll`, is loaded into the core of the unit's system while a pad is plugged in. A fault in an ordinary app closes that app; a fault in a driver can take the unit down.
 > Unofficial software can also damage a head unit for good. You use this at your own risk, without any warranty. Do not use it while driving.
 
-**There is no release yet**, only the source. **No game uses it yet** either: so far you can see your pad's buttons, sticks and triggers on its page. Games can add it with two small files, see below.
+**0.1.0-alpha is for people who know what they are doing.** The package is on the [releases](../../releases) page; it is not in the store. **No game uses it yet:** so far you can see your pad's buttons, sticks and triggers on its page. Games can add it with two small files, see below.
 
 ## Before you try it
 
