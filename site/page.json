@@ -14,7 +14,7 @@
     "Lets games use the pad: two small files for their makers."
   ],
   "know": [
-    "**No car has run it.** It was tried on a PC, with a real Xbox One S pad and the unit's own system in an emulator.",
+    "**The driver was reported to work in one car, details not known yet.** Everything else was tried on a PC, with a real Xbox One S pad and the unit's own system in an emulator.",
     "**One game of ours uses it:** [Quake II](https://ayastrebov.github.io/sensus-quake2/), a beta.",
     "**The driver runs in the core of the unit's system.** A fault in it can make the whole unit restart. Do not try it unless you can live with that.",
     "After three starts that went wrong the driver stays off until you tap **Try again**.",
@@ -23,8 +23,8 @@
   ],
   "shots": [],
   "car": {
-    "3.2": "No report yet",
-    "3.0 and 3.1": "No report yet"
+    "3.2": "One report that the driver works in a car, without its IHU version",
+    "3.0 and 3.1": "No report that names one"
   },
   "licence": "MIT",
   "shots_note": "The unit's own system runs there, so its clock and climate bar are around the app.",

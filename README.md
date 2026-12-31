@@ -3,7 +3,7 @@
 The driver for an Xbox One pad on the USB socket of the Volvo Sensus head unit (IHU, Windows Embedded Compact 7 with Qt 5.1), and a page that shows what the pad does.
 
 > [!WARNING]
-> **Not tested in a real car.** This has only run on a PC, with the unit's system in an emulator. Nobody knows yet whether it works in a car, or what it does there.
+> **The driver was reported to work in one car, details not known yet:** neither the IHU version nor the pad, nor what was tried. Everything else here comes from a PC, with the unit's system in an emulator.
 >
 > **It can make the whole head unit restart.** The driver, `gamepad.dll`, is loaded into the core of the unit's system while a pad is plugged in. A fault in an ordinary app closes that app; a fault in a driver can take the unit down.
 > Unofficial software can also damage a head unit for good. You use this at your own risk, without any warranty. Do not use it while driving.
@@ -23,7 +23,7 @@ What it does to be careful:
 - If the unit goes down in the first ten seconds, three times, the driver is not used any more until you tap **Try again** on the page.
 - The driver's reading of the pad's packets is Rust without unsafe code, and the build refuses the driver if a crash of Rust's own making (a "panic") could be reached.
 
-None of this has been tried in a car.
+No report from a car says anything about this.
 
 ## How it looks
 
