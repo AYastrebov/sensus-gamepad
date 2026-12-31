@@ -1,8 +1,13 @@
 {
-  "tint": "#cfe8c6", "ink": "#12300a", "accent": "#2f6b1c",
+  "tint": "#cfe8c6",
+  "ink": "#12300a",
+  "accent": "#2f6b1c",
   "headline": "An Xbox pad on your Volvo's Sensus screen",
-  "lead": "The driver for an Xbox One pad on the USB socket, and a page that shows what the pad does. No game uses it yet.",
-  "hero": {"image": "images/gamepad-tile.png", "alt": "A pad drawn from above, with the buttons that are held lit"},
+  "lead": "The driver for an Xbox One pad on the USB socket, and a page that shows what the pad does.",
+  "hero": {
+    "image": "images/gamepad-tile.png",
+    "alt": "A pad drawn from above, with the buttons that are held lit, and the unit's climate bar below"
+  },
   "does": [
     "Brings the driver for an Xbox One pad on a USB cable.",
     "Shows every button, both sticks and both triggers as you use them.",
@@ -10,15 +15,20 @@
   ],
   "know": [
     "**No car has run it.** It was tried on a PC, with a real Xbox One S pad and the unit's own system in an emulator.",
-    "**No game uses it yet.**",
+    "**One game of ours uses it:** [Quake II](https://ayastrebov.github.io/sensus-quake2/), a beta.",
     "**The driver runs in the core of the unit's system.** A fault in it can make the whole unit restart. Do not try it unless you can live with that.",
     "After three starts that went wrong the driver stays off until you tap **Try again**.",
     "Pull the pad out before you update or remove the app.",
     "Whether a car's USB socket gives a pad enough power is not known."
   ],
-  "shots": [
-    {"image": "images/gamepad-full.png", "alt": "The pad in full screen", "caption": "Full screen"}
-  ],
-  "car": {"3.2": "No report yet", "3.0 and 3.1": "No report yet"},
-  "licence": "MIT"
+  "shots": [],
+  "car": {
+    "3.2": "No report yet",
+    "3.0 and 3.1": "No report yet"
+  },
+  "licence": "MIT",
+  "shots_note": "The unit's own system runs there, so its clock and climate bar are around the app.",
+  "install": [
+    "**Gamepad is not in that list yet.** Take the package from the [releases page](https://github.com/AYastrebov/sensus-gamepad/releases) instead."
+  ]
 }
