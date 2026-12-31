@@ -8,12 +8,12 @@ The driver for an Xbox One pad on the USB socket of the Volvo Sensus head unit (
 > **It can make the whole head unit restart.** The driver, `gamepad.dll`, is loaded into the core of the unit's system while a pad is plugged in. A fault in an ordinary app closes that app; a fault in a driver can take the unit down.
 > Unofficial software can also damage a head unit for good. You use this at your own risk, without any warranty. Do not use it while driving.
 
-**0.1.0-alpha is for people who know what they are doing.** The package is on the [releases](../../releases) page; it is not in the store. **Only one game uses it so far,** [Quake II](https://github.com/AYastrebov/sensus-quake2), a beta. On its own page you see your pad's buttons, sticks and triggers on its page. Games can add it with two small files, see below.
+**0.1.0-alpha is for people who know what they are doing.** The package is on the [releases](../../releases) page; it is not in the store. **Only one game uses it so far,** [Quake II](https://github.com/AYastrebov/sensus-quake2), a beta. The app's own page shows your pad's buttons, sticks and triggers. Games can add it with two small files, see below.
 
 ## Before you try it
 
 - **Which pad:** tried with one, the Xbox One S controller (USB `045e:02ea`), by cable. Other pads of the Xbox One kind may work. Not the Xbox 360's, and not by Bluetooth.
-- **Not known:** whether the car's socket gives a pad enough power (it asks for 500 mA), and how a pad behaves that is started by this driver first and not by a PC. In the tests, Linux had started the pad before.
+- **Not known,** as the report from a car does not say: whether the car's socket gives a pad enough power (it asks for 500 mA), and how a pad behaves that is started by this driver first and not by a PC. In the tests, Linux had started the pad before.
 - **For an update or to remove the app, pull the pad out first:** the unit cannot delete the driver while it is in use.
 - One pad at a time.
 
@@ -33,7 +33,7 @@ No report from a car says anything about this.
 
 ## What was tested
 
-On a PC only, not in a car, 2026-12-30: the unit's own system in an emulator, with a real Xbox One S pad given to it. All buttons, both sticks and both triggers arrived, without a fault. Of 105 presses the page logged 103; the two others lasted 8 ms.
+By us on a PC only, 2026-12-30: the unit's own system in an emulator, with a real Xbox One S pad given to it. All buttons, both sticks and both triggers arrived, without a fault. Of 105 presses the page logged 103; the two others lasted 8 ms.
 
 ## For a game
 
